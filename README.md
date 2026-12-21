@@ -4,6 +4,8 @@ Find documents by the words you remember. Search PDF and DOCX text, recognize sc
 
 [**Download LocalDesk.exe for Windows x64**](https://github.com/Kalepson/LocalDesk-Releases/releases/latest/download/LocalDesk.exe) · [Release notes and checksums](https://github.com/Kalepson/LocalDesk-Releases/releases/latest)
 
+[**Download the LocalDesk 1.5.0 video tour**](https://github.com/Kalepson/LocalDesk-Releases/releases/download/v1.5.0/LocalDesk-1.5.0-Text-EN.mp4) · MP4 · 2:07 · English on-screen instructions, no narration
+
 ## Getting started
 
 1. Quit any earlier LocalDesk version from the system tray.
